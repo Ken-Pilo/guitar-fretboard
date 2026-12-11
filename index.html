@@ -188,8 +188,7 @@ body.ipad .boardScroll{zoom:1.04} body.iphone .boardScroll{zoom:.72} body.iphone
   #quiz .quizTop{display:flex!important;margin:0!important}
   #quiz .prompt{padding:4px 6px!important;margin:0!important}
   #quiz .prompt .question{padding:0!important;font-size:16px!important}
-  #quiz .feedback:empty{display:none}
-  #quiz .score{padding:3px!important}
+  #quiz .score{flex:0 0 clamp(196px,31%,260px);grid-template-columns:repeat(4,minmax(0,1fr));padding:3px!important}
   #quiz .boardScroll{margin-top:0!important}
   #quiz .quizControls{order:1;margin:0!important;padding:4px!important}
   #quiz .quizControls .row{gap:5px}
